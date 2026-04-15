@@ -1,0 +1,81 @@
+# ─── Databases ─────────────────────────────────────────────────────────────────
+# NEVER commit real data
+*.db
+*.sqlite
+*.sqlite3
+denue_crm.db
+denue_crm.sqlite
+denue.db
+denue_leads.db
+dashboard.db
+
+# ─── Environment & Secrets ────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+
+# ─── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+backend/backend.log
+backend/uvicorn.log
+
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+backend/.venv/
+.venv/
+venv/
+ENV/
+env/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ─── Node / Frontend ──────────────────────────────────────────────────────────
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.cache/
+.parcel-cache/
+.next/
+out/
+.nuxt/
+.output/
+
+# ─── Editor & OS ──────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.code-workspace
+
+# ─── Internal AI Agent Files ──────────────────────────────────────────────────
+.sisyphus/
+.ai-context/
+
+# ─── Misc ─────────────────────────────────────────────────────────────────────
+*.bak
+*.tmp
+*.temp
+coverage/
+.coverage
+htmlcov/
